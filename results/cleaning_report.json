@@ -1,0 +1,61 @@
+{
+  "raw_rows": 7535,
+  "raw_cols": 57,
+  "columns": {
+    "id": "id",
+    "shot": "Shot",
+    "ptype": "Product_Type",
+    "defect": {
+      "1": [
+        "Short_Shot_1",
+        "Bubble_1",
+        "Exfoliation_1",
+        "Blow_Hole_1",
+        "Stain_1",
+        "Dent_1",
+        "Deformation_1",
+        "Contamination_1",
+        "Impurity_1",
+        "Crack_1",
+        "Scratch_1",
+        "Buring_Mark_1",
+        "Inclusions_1"
+      ],
+      "2": [
+        "Short_Shot_2",
+        "Bubble_2",
+        "Exfoliation_2",
+        "Blow_Hole_2",
+        "Stain_2",
+        "Dent_2",
+        "Deformation_2",
+        "Contamination_2",
+        "Impurity_2",
+        "Crack_2",
+        "Scratch_2",
+        "Buring_Mark_2",
+        "Inclusions_2"
+      ]
+    }
+  },
+  "dup_rows_within_run_shot": 2918,
+  "conflicting_run_shot_keys": 0,
+  "unique_run_shot": 4617,
+  "rows_repeated_across_runs": 0,
+  "cross_run_identical": [],
+  "products": 9234,
+  "defects": 1144,
+  "defects_by_cavity": {
+    "1": 783,
+    "2": 361
+  },
+  "shots_by_run": {
+    "1": 1099,
+    "2": 1157,
+    "3": 397,
+    "4": 600,
+    "5": 725,
+    "6": 4,
+    "7": 635
+  }
+}

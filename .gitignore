@@ -1,0 +1,5 @@
+DieCasting_Quality_Raw_Data.csv
+*.xlsx
+__pycache__/
+*.pyc
+.venv/
